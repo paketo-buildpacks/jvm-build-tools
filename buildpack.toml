@@ -383,17 +383,17 @@ api = "0.7"
       uri = "https://github.com/sbt/sbt/blob/develop/LICENSE"
 
   [[metadata.dependencies]]
-    checksum = "sha256:54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999"
-    cpe = "cpe:2.3:a:lightbend:sbt:2.1.1:*:*:*:*:*:*:*"
+    checksum = "sha256:e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64"
+    cpe = "cpe:2.3:a:lightbend:sbt:2.1.2:*:*:*:*:*:*:*"
     id = "sbt"
     name = "Scala SBT"
-    purl = "pkg:generic/sbt@2.1.1"
-    sha256 = "54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999"
-    source = "https://github.com/sbt/sbt/archive/refs/tags/v2.1.1.tar.gz"
-    source-checksum = "sha256:37dfdf61a1a751d5fd28164ceae7da5ed79206743415a757d2e5b2838bfdd2f7"
+    purl = "pkg:generic/sbt@2.1.2"
+    sha256 = "e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64"
+    source = "https://github.com/sbt/sbt/archive/refs/tags/v2.1.2.tar.gz"
+    source-checksum = "sha256:a8980c07a7e7aec43b5de291e5092c4f9390074bd2730dd64a7be809bd7753ef"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://github.com/sbt/sbt/releases/download/v2.1.1/sbt-2.1.1.tgz"
-    version = "2.1.1"
+    uri = "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz"
+    version = "2.1.2"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
