@@ -243,23 +243,6 @@ api = "0.7"
       uri = "https://github.com/technomancy/leiningen/blob/stable/COPYING"
 
   [[metadata.dependencies]]
-    checksum = "sha256:5ae63b082ed33bf4c29bf1a8317c5c15249d1bc753676b2f5177fb3804ad6f77"
-    cpe = "cpe:2.3:a:cognitect:clojure:1.12.6:*:*:*:*:*:*:*"
-    id = "clojure"
-    name = "Clojure"
-    purl = "pkg:generic/clojure@1.12.6?arch=amd64"
-    sha256 = "5ae63b082ed33bf4c29bf1a8317c5c15249d1bc753676b2f5177fb3804ad6f77"
-    source = "https://github.com/clojure/clojure/archive/refs/tags/clojure-1.12.6.tar.gz"
-    source-checksum = "sha256:2595fc6196c127352fc1fe4e8a2343cb8a80733b9f2dfd79c669f43adfdc14aa"
-    stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://download.clojure.org/install/linux-install-1.12.6.1673.sh"
-    version = "1.12.6"
-
-    [[metadata.dependencies.licenses]]
-      type = "Eclipse Public License - v 1.0"
-      uri = "https://github.com/clojure/clojure/blob/master/epl-v10.html"
-
-  [[metadata.dependencies]]
     checksum = "sha256:4b0d4df753c477683c6237906e65cdaad1d30ab6283b3afe8abfbaca48e90120"
     cpe = "cpe:2.3:a:cognitect:clojure:1.12.7:*:*:*:*:*:*:*"
     id = "clojure"
@@ -271,6 +254,23 @@ api = "0.7"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
     uri = "https://download.clojure.org/install/linux-install-1.12.7.1681.sh"
     version = "1.12.7"
+
+    [[metadata.dependencies.licenses]]
+      type = "Eclipse Public License - v 1.0"
+      uri = "https://github.com/clojure/clojure/blob/master/epl-v10.html"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:c688df4b6a1308e9361d04592ccca57b4c206c1bf9cb77e65fc814954ecdf86e"
+    cpe = "cpe:2.3:a:cognitect:clojure:1.12.8:*:*:*:*:*:*:*"
+    id = "clojure"
+    name = "Clojure"
+    purl = "pkg:generic/clojure@1.12.8?checksum=c688df4b6a1308e9361d04592ccca57b4c206c1bf9cb77e65fc814954ecdf86e&download_url=https://download.clojure.org/install/linux-install-1.12.8.1686.sh"
+    sha256 = "c688df4b6a1308e9361d04592ccca57b4c206c1bf9cb77e65fc814954ecdf86e"
+    source = "https://github.com/clojure/clojure/archive/refs/tags/clojure-1.12.8.tar.gz"
+    source-checksum = "sha256:cfa604b1c9b5edc01a598e71a9294cbb0e16d45e4e4324d9a12726f6e6b8f400"
+    stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
+    uri = "https://download.clojure.org/install/linux-install-1.12.8.1686.sh"
+    version = "1.12.8"
 
     [[metadata.dependencies.licenses]]
       type = "Eclipse Public License - v 1.0"
