@@ -329,18 +329,18 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:1a1c2ad0de53669c6d2bf64e2b6bcc7cb96f592c543230f00b4209002b19083c"
-    cpe = "cpe:2.3:a:apache:mvnd:1.0.6:*:*:*:*:*:*:*"
+    checksum = "sha256:b0f3bc80db8f0f893459919802a3e5910540ee6dba7a7150c4b7ac751c5b1cdb"
+    cpe = "cpe:2.3:a:apache:mvnd:1.1.0:*:*:*:*:*:*:*"
     id = "mvnd"
     name = "Apache Maven Daemon"
     os = "linux"
-    purl = "pkg:generic/apache-mvnd@1.0.6?arch=amd64"
-    sha256 = "1a1c2ad0de53669c6d2bf64e2b6bcc7cb96f592c543230f00b4209002b19083c"
-    source = "https://github.com/apache/maven-mvnd/archive/refs/tags/1.0.6.tar.gz"
-    source-checksum = "sha256:c430af196511a680262dda91750071bbc2d01278fc603a574989fc337b94a894"
+    purl = "pkg:generic/apache-mvnd@1.1.0?arch=amd64"
+    sha256 = "b0f3bc80db8f0f893459919802a3e5910540ee6dba7a7150c4b7ac751c5b1cdb"
+    source = "https://github.com/apache/maven-mvnd/archive/refs/tags/1.1.0.tar.gz"
+    source-checksum = "sha256:750046b57c1622f3fb1dd6b224018bc49fa301b683bbe86f9a25036df5472351"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-amd64.zip"
-    version = "1.0.6"
+    uri = "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-amd64.zip"
+    version = "1.1.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
@@ -348,18 +348,18 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:f23c319112f9f1ac50082eed2768f24551420fd2f31773045679de1e831588b7"
-    cpe = "cpe:2.3:a:apache:mvnd:1.0.6:*:*:*:*:*:*:*"
+    checksum = "sha256:5e8234894e0310e0db8964d67b8eeb6277eeedf0627ee3b4484b8248e92b845f"
+    cpe = "cpe:2.3:a:apache:mvnd:1.1.0:*:*:*:*:*:*:*"
     id = "mvnd"
     name = "Apache Maven Daemon"
     os = "linux"
-    purl = "pkg:generic/apache-mvnd@1.0.6?arch=arm64"
-    sha256 = "f23c319112f9f1ac50082eed2768f24551420fd2f31773045679de1e831588b7"
-    source = "https://github.com/apache/maven-mvnd/archive/refs/tags/1.0.6.tar.gz"
-    source-checksum = "sha256:c430af196511a680262dda91750071bbc2d01278fc603a574989fc337b94a894"
+    purl = "pkg:generic/apache-mvnd@1.1.0?arch=arm64"
+    sha256 = "5e8234894e0310e0db8964d67b8eeb6277eeedf0627ee3b4484b8248e92b845f"
+    source = "https://github.com/apache/maven-mvnd/archive/refs/tags/1.1.0.tar.gz"
+    source-checksum = "sha256:750046b57c1622f3fb1dd6b224018bc49fa301b683bbe86f9a25036df5472351"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-aarch64.zip"
-    version = "1.0.6"
+    uri = "https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-aarch64.zip"
+    version = "1.1.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
